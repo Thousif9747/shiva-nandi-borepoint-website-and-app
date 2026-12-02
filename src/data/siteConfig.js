@@ -51,7 +51,7 @@ export const siteConfig = {
   },
 
   // --- Website / SEO (change after getting a real domain) ---
-  website: 'https://shivanandiborewellpoint.in/',
+  website: 'https://shivanandiborewell.com/',
 
   // --- Google Map (placeholder - replace query with exact business location) ---
   mapEmbedUrl:

@@ -36,10 +36,10 @@ export default function ServiceCard({ service, index = 0, onEnquire }) {
   )
 
   return (
-    <article className="card group flex flex-col p-5 transition-all duration-300 hover:-translate-y-1 hover:shadow-lift">
+    <article className="card group flex flex-col p-5 hover:shadow-lift focus-within:shadow-lift motion-safe:transition-[translate,box-shadow] motion-safe:duration-300 motion-safe:hover:-translate-y-1">
       {/* icon + number */}
       <div className="mb-4 flex items-start justify-between">
-        <span className={`grid h-12 w-12 place-items-center rounded-xl ${TILE_STYLES[index % 3]}`}>
+        <span className={`grid h-12 w-12 place-items-center rounded-xl motion-safe:transition-transform motion-safe:group-hover:scale-110 motion-safe:group-focus-within:scale-110 ${TILE_STYLES[index % 3]}`}>
           <ServiceIcon name={service.icon} size={24} />
         </span>
         <span className="text-[13px] font-bold tabular-nums text-ink-900/20">

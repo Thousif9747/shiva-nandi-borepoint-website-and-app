@@ -1,52 +1,28 @@
 {
   "gallery": [
     {
-      "src": "/images/work-1.svg",
-      "alt": {
-        "en": "Sample photo - point identification work",
-        "kn": "ಮಾದರಿ ಫೋಟೋ - ಪಾಯಿಂಟ್ ಗುರುತಿಸುವಿಕೆ"
-      },
-      "placeholder": true
+      "src": "/images/site-bidadi.jpg",
+      "alt": { "en": "Borewell drilling in Bidadi", "kn": "ಬಿಡದಿಯಲ್ಲಿ ಬೋರ್‌ವೆಲ್ ಡ್ರಿಲ್ಲಿಂಗ್" }
     },
     {
-      "src": "/images/work-2.svg",
-      "alt": {
-        "en": "Sample photo - lorry drilling rig",
-        "kn": "ಮಾದರಿ ಫೋಟೋ - ಲಾರಿ ಡ್ರಿಲಿಂಗ್"
-      },
-      "placeholder": true
+      "src": "/images/site-kengeri-h-gollahalli.jpg",
+      "alt": { "en": "Borewell drilling in Kengeri H Gollahalli", "kn": "ಕೆಂಗೇರಿ ಎಚ್. ಗೊಲ್ಲಹಳ್ಳಿಯಲ್ಲಿ ಬೋರ್‌ವೆಲ್ ಡ್ರಿಲ್ಲಿಂಗ್" }
     },
     {
-      "src": "/images/work-3.svg",
-      "alt": {
-        "en": "Sample photo - camera scanning",
-        "kn": "ಮಾದರಿ ಫೋಟೋ - ಕ್ಯಾಮರಾ ಸ್ಕ್ಯಾನಿಂಗ್"
-      },
-      "placeholder": true
+      "src": "/images/site-harohalli.jpg",
+      "alt": { "en": "Drilling rig at an industrial site in Harohalli", "kn": "ಹಾರೋಹಳ್ಳಿಯ ಕೈಗಾರಿಕಾ ಸ್ಥಳದಲ್ಲಿ ಡ್ರಿಲ್ಲಿಂಗ್ ಯಂತ್ರ" }
     },
     {
-      "src": "/images/work-4.svg",
-      "alt": {
-        "en": "Sample photo - borewell recharge pit",
-        "kn": "ಮಾದರಿ ಫೋಟೋ - ರೀಚಾರ್ಜ್ ಪಿಟ್"
-      },
-      "placeholder": true
+      "src": "/images/site-hosakerehalli.jpg",
+      "alt": { "en": "Borewell drilling on Kerekodi Road, Hosakerehalli", "kn": "ಹೊಸಕೆರೆಹಳ್ಳಿಯ ಕೆರೆಕೋಡಿ ರಸ್ತೆಯಲ್ಲಿ ಬೋರ್‌ವೆಲ್ ಡ್ರಿಲ್ಲಿಂಗ್" }
     },
     {
-      "src": "/images/work-5.svg",
-      "alt": {
-        "en": "Sample photo - borewell repair",
-        "kn": "ಮಾದರಿ ಫೋಟೋ - ಬೋರವೆಲ್ ದುರಸ್ತಿ"
-      },
-      "placeholder": true
+      "src": "/images/site-chintamani.jpg",
+      "alt": { "en": "Borewell drilling at night in Chintamani", "kn": "ಚಿಂತಾಮಣಿಯಲ್ಲಿ ರಾತ್ರಿ ಬೋರ್‌ವೆಲ್ ಡ್ರಿಲ್ಲಿಂಗ್" }
     },
     {
-      "src": "/images/work-6.svg",
-      "alt": {
-        "en": "Sample photo - finished borewell at a site",
-        "kn": "ಮಾದರಿ ಫೋಟೋ - ಸ್ಥಳದಲ್ಲಿ ಮುಗಿದ ಬೋರವೆಲ್"
-      },
-      "placeholder": true
+      "src": "/images/site-tataguni.jpg",
+      "alt": { "en": "Borewell drilling beside a building in Tataguni", "kn": "ತಾತಾಗುಣಿಯಲ್ಲಿ ಕಟ್ಟಡದ ಪಕ್ಕದಲ್ಲಿ ಬೋರ್‌ವೆಲ್ ಡ್ರಿಲ್ಲಿಂಗ್" }
     }
   ]
 }

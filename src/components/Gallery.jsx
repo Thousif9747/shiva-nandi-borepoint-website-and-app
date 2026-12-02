@@ -84,7 +84,7 @@ export default function Gallery() {
                   loading="lazy"
                   width="800"
                   height="600"
-                  className="aspect-[4/3] w-full object-cover"
+                  className="aspect-[4/5] w-full bg-ink-950 object-contain"
                 />
               </button>
               {item.placeholder ? (
@@ -92,7 +92,7 @@ export default function Gallery() {
                   {s.placeholder}
                 </figcaption>
               ) : (
-                <figcaption className="sr-only">{tr(item.alt)}</figcaption>
+                <figcaption className="mt-2 text-sm font-medium text-ink-800">{tr(item.alt)}</figcaption>
               )}
             </Reveal>
           ))}

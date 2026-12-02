@@ -1,0 +1,153 @@
+.opening-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  overflow: hidden;
+  color: #f1fafa;
+  background: radial-gradient(ellipse at center, #0a3843, #041a24 80%);
+  animation: opening-exit 380ms 2100ms cubic-bezier(.77, 0, .18, 1) both;
+}
+
+.opening-intro::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(#a4e7ec14 1px, transparent 1px), linear-gradient(90deg, #a4e7ec14 1px, transparent 1px);
+  background-size: 30px 30px;
+  mask-image: radial-gradient(ellipse, #000 10%, transparent 76%);
+}
+
+.opening-intro__brand {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 21px;
+  padding: 24px;
+  text-align: center;
+}
+
+.opening-intro__emblem {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: clamp(84px, 21vmin, 124px);
+  aspect-ratio: 1;
+  perspective: 460px;
+}
+
+.opening-intro__emblem img {
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 8px 28px #0006;
+  animation: opening-logo-in 880ms both;
+}
+
+.opening-intro__glow,
+.opening-intro__echo,
+.opening-intro__ring {
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+}
+
+.opening-intro__glow {
+  inset: -20%;
+  background: radial-gradient(circle, #62fadd88, transparent 68%);
+  animation: opening-glow 800ms 120ms ease-out both;
+}
+
+.opening-intro__echo {
+  border: 1px solid #86ffde;
+  animation: opening-ripple 650ms 390ms ease-out both;
+}
+
+.opening-intro__ring { border: 1px solid #a4e7ec36; }
+.opening-intro__ring::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border: 2px solid transparent;
+  border-top-color: #7bf5dc;
+  border-right-color: #7bf5dc66;
+  border-radius: inherit;
+  animation: opening-sweep 860ms 40ms ease-out both;
+}
+
+.opening-intro__brand strong {
+  font-size: clamp(1rem, 3vw, 1.35rem);
+  letter-spacing: -.02em;
+  animation: opening-copy-in 350ms 340ms ease-out both;
+}
+
+.opening-intro__services {
+  display: grid;
+  gap: 6px;
+  margin-top: -9px;
+  color: #dbf0ee;
+  font-size: clamp(.83rem, 2vw, .99rem);
+  font-weight: 600;
+  animation: opening-copy-in 340ms 480ms ease-out both;
+}
+
+.opening-intro__services small { color: #a0d1d0; font-size: .76rem; }
+
+.opening-intro__skip {
+  position: absolute;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  min-height: 44px;
+  padding: .5rem 1rem;
+  border: 1px solid #a4e7ec55;
+  border-radius: 999px;
+  background: #041a24;
+  color: #f1fafa;
+  font-size: .875rem;
+  cursor: pointer;
+}
+
+.opening-intro__skip:hover { background: #0a3843; }
+.opening-intro__skip:focus-visible { outline: 2px solid #7bf5dc; outline-offset: 4px; }
+
+@keyframes opening-logo-in {
+  0% { opacity: 0; transform: translateY(20px) rotateY(-78deg) rotateZ(-12deg) scale(.63); animation-timing-function: cubic-bezier(.17, .65, .25, 1); }
+  55% { opacity: 1; transform: translateY(-7px) rotateY(16deg) rotateZ(3deg) scale(1.08); animation-timing-function: ease-out; }
+  100% { opacity: 1; transform: none; }
+}
+
+@keyframes opening-glow {
+  0%, 100% { opacity: 0; transform: scale(.7); }
+  45% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes opening-ripple {
+  from { opacity: .62; transform: scale(.94); }
+  to { opacity: 0; transform: scale(1.49); }
+}
+
+@keyframes opening-sweep {
+  0% { opacity: 0; transform: rotate(-135deg); }
+  22% { opacity: 1; }
+  100% { opacity: 0; transform: rotate(225deg); }
+}
+
+@keyframes opening-copy-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes opening-exit {
+  from { clip-path: inset(0); }
+  to { clip-path: inset(0 0 100% 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opening-intro { animation-duration: 1ms; animation-delay: 0s; }
+  .opening-intro__emblem img, .opening-intro__glow, .opening-intro__echo,
+  .opening-intro__ring::after, .opening-intro__brand strong, .opening-intro__services { animation: none; }
+}

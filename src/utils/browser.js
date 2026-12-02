@@ -45,6 +45,25 @@ export function prefersReducedMotion() {
   return window.matchMedia('(prefers-reduced-motion: reduce)').matches
 }
 
+const openingIntroKey = 'borepoint-opening-seen'
+
+export function shouldShowOpeningIntro() {
+  if (typeof window === 'undefined' || prefersReducedMotion() || window.location.hash) return false
+  try {
+    return window.sessionStorage.getItem(openingIntroKey) !== '1'
+  } catch {
+    return true
+  }
+}
+
+export function rememberOpeningIntro() {
+  try {
+    window.sessionStorage.setItem(openingIntroKey, '1')
+  } catch {
+    // Session storage can be unavailable in restricted browser contexts.
+  }
+}
+
 /** Scroll an element into view (used for prefilling the enquiry form). */
 export function scrollToId(id, block = 'start') {
   if (typeof document === 'undefined') return

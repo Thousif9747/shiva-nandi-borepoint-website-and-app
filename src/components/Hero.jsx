@@ -59,7 +59,7 @@ export default function Hero({ onBook }) {
             <button
               type="button"
               onClick={onBook}
-              className="btn btn-primary w-full justify-between gap-3 px-5 sm:w-auto"
+              className="btn btn-primary group w-full justify-between gap-3 px-5 sm:w-auto"
             >
               <span className="inline-flex items-center gap-2.5">
                 <CalendarDays size={18} aria-hidden="true" />
@@ -69,7 +69,7 @@ export default function Hero({ onBook }) {
                 aria-hidden="true"
                 className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white text-ink-900"
               >
-                <ArrowRight size={16} />
+                <ArrowRight size={16} className="motion-safe:transition-transform motion-safe:group-hover:translate-x-0.5 motion-safe:group-focus-visible:translate-x-0.5" />
               </span>
             </button>
             <a href={waHref} target="_blank" rel="noopener noreferrer" className="btn btn-outline w-full sm:w-auto">
@@ -111,9 +111,9 @@ export default function Hero({ onBook }) {
           </a>
         </div>
 
-        {/* real work photo (replaces the old animated illustration) */}
+        {/* Featured work photo */}
         <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-          <div className="card relative overflow-hidden p-4 sm:p-6">
+          <figure className="card m-0 overflow-hidden p-4 sm:p-6">
             <img
               src="/images/lorry-photo.png"
               alt={tr({ en: 'Borewell lorry drilling rig at a site', kn: 'ಸ್ಥಳದಲ್ಲಿ ಬೋರವೆಲ್ ಲಾರಿ ಡ್ರಿಲ್ಲಿಂಗ್ ರಿಗ್' })}
@@ -121,10 +121,10 @@ export default function Hero({ onBook }) {
               height="486"
               className="h-auto w-full rounded-xl"
             />
-            <div className="absolute bottom-4 left-4 right-4 inline-flex items-center justify-center rounded-full bg-ink-950/90 px-3 py-2 text-center text-[11px] font-semibold text-aqua-300 sm:text-xs">
+            <figcaption className="mt-2 text-center text-xs font-semibold text-ink-800">
               {tr(siteConfig.hero.eyebrow)}
-            </div>
-          </div>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>

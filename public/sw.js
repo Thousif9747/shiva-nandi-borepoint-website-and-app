@@ -1,6 +1,6 @@
 /* Shivanandi Borewell Point - simple offline-first service worker */
-const CACHE = 'shivanandi-v3'
-const CORE = ['/', '/index.html', '/manifest.json', '/favicon.svg']
+const CACHE = 'shivanandi-v4'
+const CORE = ['/', '/index.html', '/manifest.json', '/favicon.svg', '/images/opening-logo.webp']
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

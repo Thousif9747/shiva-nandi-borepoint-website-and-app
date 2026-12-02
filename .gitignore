@@ -14,6 +14,16 @@ dist-ssr
 .env
 .env.*
 .netlify
+*.aab
+*.apk
+*.jks
+*.keystore
+/play-store/private/
+/play-store/releases/
+/android/.gradle/
+/android/app/build/
+/android/build/
+/android/local.properties
 
 # Editor directories and files
 .vscode/*

@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.shivanandiborewell.app",
+      "sha256_cert_fingerprints": [
+        "3B:83:AB:0B:EC:B8:26:29:50:55:C2:8A:C3:6F:A1:9B:66:3B:09:AF:44:12:BC:09:77:A7:F7:2F:B9:45:D1:6D"
+      ]
+    }
+  }
+]

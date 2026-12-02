@@ -100,6 +100,9 @@ export default function Footer() {
           © {year} {siteConfig.businessName}. {s.rights}
         </p>
         <p className="mt-1.5 text-[12px] max-w-xl mx-auto text-cream-200/45">{s.disclaimer}</p>
+        <a href="/privacy/" className="mt-3 inline-block text-sm text-cream-200 underline underline-offset-4">
+          {tr({ en: 'Privacy Policy', kn: 'ಗೌಪ್ಯತಾ ನೀತಿ' })}
+        </a>
       </div>
     </footer>
   )
